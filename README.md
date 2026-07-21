@@ -1,4 +1,4 @@
-# Exclusiva Modas — Landing Page
+ # Exclusiva Modas — Landing Page
 
 Projeto de portfólio: uma landing page para a **Exclusiva Modas**, uma boutique de roupas femininas em Engenheiro Pedreira, Japeri (RJ).
 
